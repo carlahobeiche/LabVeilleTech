@@ -1,0 +1,4 @@
+baseURL = "https://carlahobeiche.github.io/LabVeilleTech/"
+languageCode = "fr"
+title = "Ma veille technologique"
+theme = "PaperMod"
